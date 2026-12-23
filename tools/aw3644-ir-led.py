@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 divilis <choetin@gmail.com>
 """Minimal AW3644 (ACPI AWDZ3644) IR LED helper over /dev/i2c-4."""
 import fcntl
 import os

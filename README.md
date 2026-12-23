@@ -264,5 +264,7 @@ systemctl --user restart wireplumber
 
 ## 9. 许可证
 
+Copyright (C) 2026 divilis `<choetin@gmail.com>`
+
 本项目以 **GNU General Public License v3.0（GPLv3）** 发布，详见 [LICENSE](LICENSE)。
 其中 `int3472-discrete/` 与 `ipu-bridge-gcti1029/` 目录下基于 Linux 内核原始文件修改的文件保留其原有 `SPDX-License-Identifier` 声明（与 GPLv3 兼容性说明请参考对应源码文件头）。

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 divilis <choetin@gmail.com>
 """Read-only dump of camera/INT3472 GNVS fields from DSDT.dsl + /dev/mem."""
 import mmap
 import os

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 divilis <choetin@gmail.com>
 """Howdy recording plugin for Huawei MateBook X Pro 2024 GC1029 IR + AW3644 LED."""
 import atexit
 import fcntl

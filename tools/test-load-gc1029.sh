@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 divilis <choetin@gmail.com>
 # Temporary hot-reload test for GC1029 IR camera (does NOT install/modify DKMS).
 # Reverts completely on reboot.
 set -euo pipefail
