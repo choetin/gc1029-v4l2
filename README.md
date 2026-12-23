@@ -1,5 +1,7 @@
 # Huawei MateBook X Pro 2024（VGHH-XX）红外摄像头（GC1029）Linux 驱动移植与 Howdy 人脸解锁
 
+**简体中文** | [English](README_EN.md)
+
 本项目为 **Huawei MateBook X Pro 2024（`VGHH-XX` / Intel Meteor Lake IPU6）** 上的 **GalaxyCore GC1029 红外（Windows Hello）摄像头**、**INT3472 共享 GPIO 供电** 及 **Awinic AW3644 双路红外补光灯** 提供了完整的 Linux 移植方案，并打通了 **Howdy 2.6.1**（`sudo` 与 GDM 锁屏人脸解锁）。
 
 已在 **Ubuntu（Linux `7.0.0-48-generic`）** 上实机验证通过：
