@@ -1,5 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 /*
+ * Copyright (C) 2026 divilis <choetin@gmail.com>
+ *
  * GalaxyCore GC1029 IR sensor driver (Intel IPU6 / Meteor Lake)
  *
  * 1/9" 720p (1280x720) 10-bit IR CMOS sensor, MIPI CSI-2, as wired on the
