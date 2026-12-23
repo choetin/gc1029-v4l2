@@ -1,0 +1,37 @@
+# Proprietary Windows driver files & ACPI dumps (do not track)
+win_driver/
+acpi/
+
+# Captured test frames & images
+*.raw
+*.png
+*.pgm
+*.jpg
+*.jpeg
+
+# Kernel build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+.*.cmd
+*.order
+*.symvers
+*.ur-safe
+.tmp_versions/
+Module.symvers
+modules.order
+*.a
+*.dwo
+*.usym
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor / OS junk
+.DS_Store
+*~
+*.swp

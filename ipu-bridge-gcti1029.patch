@@ -1,0 +1,11 @@
+--- a/ipu-bridge.c
++++ b/ipu-bridge.c
+@@ -71,6 +71,8 @@ static const struct ipu_sensor_config ipu_supported_sensors[] = {
+ 	IPU_SENSOR_CONFIG("INT347E", 1, 319200000),
+ 	/* GalaxyCore GC2607 */
+ 	IPU_SENSOR_CONFIG("GCTI2607", 1, 336000000),
++	/* GalaxyCore GC1029 (IR / Windows Hello) */
++	IPU_SENSOR_CONFIG("GCTI1029", 1, 211200000),
+ 	/* Hynix Hi-556 */
+ 	IPU_SENSOR_CONFIG("INT3537", 1, 437000000),
+ 	/* Lontium lt6911uxe */
